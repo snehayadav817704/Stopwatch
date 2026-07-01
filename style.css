@@ -1,0 +1,64 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    linear-gradient(135deg,#0f172a,#1e293b,#334155);
+    font-family: Arial, sans-serif;
+    background-color:grey;
+
+}
+#stop-watch{
+    border: 1px solid black;
+    border-radius: 10px;
+    width: 300px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    box-shadow:  0 10px 50px lightblue;
+    border-radius: 50px;
+    background-color: black;
+    backdrop-filter: blur(10px);
+}
+#result{
+    font-size: 45px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 800;
+
+}
+button{
+    width: 80px;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    font-family: 20px;
+font-family: 'Courier New', Courier, monospace;
+font-weight: 600;
+color: white;
+}
+button:hover{
+    box-shadow: 2px 2px 15px rgba(27,38,185,0.9);
+    border: 1px solid black;
+    cursor: pointer;
+}
+#start-button{
+    background-color: rgb(2, 61, 23);
+
+}
+#stop-button{
+    background-color: blue;
+
+}
+#reset-button{
+    background-color: brown;
+}
+#switch{
+    display: flex;
+    padding: 20px;
+    gap: 10pxS;
+}
